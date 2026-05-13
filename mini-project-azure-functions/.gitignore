@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.zip
+demo-output.json

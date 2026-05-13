@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "SENSOR_QUEUE_NAME": "sensor-ingest",
+    "SENSOR_TABLE_NAME": "SensorReadings"
+  }
+}

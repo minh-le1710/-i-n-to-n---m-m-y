@@ -1,0 +1,72 @@
+{
+  "baseUrl": "https://func-cc-mini-05115199.azurewebsites.net/api",
+  "capturedAt": "2026-05-11T05:37:26Z",
+  "samples": {
+    "health_ms": [
+      285.73,
+      210.64,
+      187.39,
+      194.25,
+      179.42
+    ],
+    "post_readings_ms": [
+      251.25,
+      196.35,
+      177.48,
+      203.76,
+      248.77
+    ],
+    "recent_ms": [
+      1263.22,
+      1233.63,
+      215.85,
+      225.24,
+      211.36
+    ],
+    "summary_ms": [
+      217.03,
+      195.14,
+      202.41,
+      203.03,
+      177.8
+    ]
+  },
+  "summary": {
+    "health_ms": {
+      "avg_ms": 211.49,
+      "min_ms": 179.42,
+      "max_ms": 285.73
+    },
+    "post_readings_ms": {
+      "avg_ms": 215.52,
+      "min_ms": 177.48,
+      "max_ms": 251.25
+    },
+    "recent_ms": {
+      "avg_ms": 629.86,
+      "min_ms": 211.36,
+      "max_ms": 1263.22
+    },
+    "summary_ms": {
+      "avg_ms": 199.08,
+      "min_ms": 177.8,
+      "max_ms": 217.03
+    }
+  },
+  "api_result_snapshot": {
+    "recent_count": 8,
+    "summary": {
+      "totalReadings": 8,
+      "averageTemperature": 31.15,
+      "averageHumidity": 63.92,
+      "warningCount": 1,
+      "latestReadingAt": "2026-05-11T05:37:28.572Z",
+      "sensors": [
+        "sensor-bench-1",
+        "sensor-bench-2",
+        "sensor-lab-01",
+        "sensor-lab-02"
+      ]
+    }
+  }
+}

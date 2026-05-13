@@ -1,0 +1,16 @@
+{
+  "name": "azure-functions-sensor-backend",
+  "version": "1.0.0",
+  "description": "Serverless sensor ingestion backend built with Azure Functions, Azure Queue Storage, and Azure Table Storage.",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.3.1",
+    "@azure/functions": "^4.7.1"
+  }
+}
